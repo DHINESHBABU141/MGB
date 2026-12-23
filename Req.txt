@@ -1,0 +1,356 @@
+
+MGB AI PROJECT – COMPLETE SOFTWARE DOWNLOAD CHECKLIST
+
+1. ESSENTIAL SOFTWARE
+- Miniforge Windows x64
+- Python 3.12
+- Visual Studio Code
+- JupyterLab
+- WinPython (Backup Python)
+- Conda-Pack
+- Power BI Desktop
+
+2. VS CODE OFFLINE EXTENSIONS
+- Python (Microsoft) – .vsix
+- Jupyter (Microsoft) – .vsix
+- Pylance (Microsoft) – .vsix
+
+3. ADDITIONAL SOFTWARE
+- DB Browser for SQLite
+- MATLAB 
+
+4. PYTHON LIBRARIES
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+lightgbm
+catboost
+matplotlib
+seaborn
+plotly
+joblib
+openpyxl
+nptdms
+PyWavelets
+streamlit
+tsfresh
+sktime
+statsmodels
+imbalanced-learn
+filterpy
+h5py
+tqdm
+pydantic
+fastapi
+uvicorn
+pyarrow
+pytest
+jupyterlab
+notebook
+ipykernel
+
+5. TECHNICAL DOCUMENTATION
+- Python 3.12 Documentation
+- NumPy Documentation
+- Pandas Documentation
+- SciPy Documentation
+- Scikit-learn Documentation
+- XGBoost Documentation
+- LabVIEW Documentation
+- NI-DAQmx Python Documentation
+- Streamlit Documentation
+- Signal Processing and FFT Reference
+- Vibration Analysis Reference
+- Predictive Maintenance Reference
+
+6. DATASETS FOR PRACTICE
+- NASA Prognostics Data Repository
+- NASA Bearing Dataset
+- Synthetic Healthy/Faulty Gearbox CSV Dataset
+
+
+7. FINAL OFFLINE BACKUP
+- Miniforge Installer
+- Complete Python Environment
+- All Package Dependencies
+- Conda-Pack Environment Archive
+- VS Code Installers
+- VS Code VSIX Extensions
+- GitHub ZIP
+- Documentation PDFs
+- Sample Datasets
+- Installation Instructions
+
+
+
+
+# MASTER PROJECT HANDOVER – HAL MGB INTELLIGENT TEST MONITORING SYSTEM
+
+## 1. PROJECT BACKGROUND
+
+Project: Data Analysis and Development of AI Model for MGB Test Rig.
+
+Objective: Develop an intelligent gearbox test monitoring system using sensor data, machine learning, signal processing and a real-time dashboard.
+
+Work environment:
+- Windows PC.
+- Internet available only during initial preparation.
+- Later operation through internal LAN without internet.
+- Git is not permitted.
+- Mobile phones are prohibited at the workplace.
+- All software and libraries must work offline.
+- Software installation and data transfers require organisational approval.
+
+## 2. AVAILABLE DATA
+
+Both healthy and faulty data are available.
+
+Data formats:
+- CSV
+- NI TDMS
+
+Expected sensor parameters:
+- Vibration
+- Temperature
+- Pressure
+- Torque
+- RPM
+- Load
+- Test-stage information
+
+Actual column names, sampling frequency and fault labels must be confirmed from approved data.
+
+## 3. PROPOSED SYSTEM ARCHITECTURE
+
+DAQ → LabVIEW → Python → Preprocessing → Signal Processing → Feature Extraction → ML Model → Dashboard
+
+The system should support:
+- Historical CSV uploads.
+- TDMS file processing.
+- Continuous DAQ data processing.
+- Healthy/faulty classification.
+- Abnormal-condition detection.
+- Sensor trend monitoring.
+- Early-warning alerts.
+- Test reports.
+
+The AI must complement existing DAQ protection and must never replace or interfere with safety interlocks.
+
+## 4. SOFTWARE TO PREPARE
+
+- Miniforge Windows x64
+- Python 3.12
+- VS Code
+- JupyterLab
+- WinPython backup
+- Conda-Pack
+- VS Code Python extension
+- VS Code Jupyter extension
+- VS Code Pylance extension
+- Notepad++
+- DB Browser for SQLite
+- Power BI Desktop (optional)
+- MATLAB (only if licensed and approved)
+
+Git is not required.
+
+## 5. PYTHON LIBRARY MASTER LIST
+
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+lightgbm
+catboost
+matplotlib
+seaborn
+plotly
+joblib
+openpyxl
+nptdms
+PyWavelets
+streamlit
+tsfresh
+sktime
+statsmodels
+imbalanced-learn
+filterpy
+h5py
+tqdm
+pydantic
+fastapi
+uvicorn
+pyarrow
+pytest
+jupyterlab
+notebook
+ipykernel
+
+Install all libraries and dependencies inside one Python environment called mgb-ai.
+
+Verify all imports and test after disconnecting internet.
+
+## 6. AI MODEL DEVELOPMENT
+
+Initial model:
+- Random Forest Classifier.
+
+Comparison models:
+- XGBoost
+- LightGBM
+- CatBoost
+- Support Vector Machine
+
+Additional methods:
+- Isolation Forest for anomaly detection.
+- Statistical and time-series analysis for trend monitoring.
+
+Evaluation:
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion matrix
+- False alarm rate
+- Missed fault rate
+
+Use separate test runs for model validation to prevent data leakage.
+
+Do not select a model based on accuracy alone.
+
+## 7. SIGNAL PROCESSING
+
+Prepare programs for:
+- FFT
+- RMS
+- Standard deviation
+- Variance
+- Kurtosis
+- Skewness
+- Peak-to-peak amplitude
+- Crest factor
+- Frequency-domain features
+- Wavelet analysis
+
+Include appropriate filtering and windowing based on actual sampling frequency.
+
+## 8. REAL-TIME DEVELOPMENT
+
+Proposed architecture:
+
+DAQ → LabVIEW → Python → ML prediction → Streamlit dashboard.
+
+Prepare:
+- LabVIEW-to-Python communication example.
+- Data buffering.
+- Rolling-window processing.
+- Feature extraction.
+- Continuous prediction.
+- Live dashboard updates.
+
+Check whether vibration data are high-frequency waveforms or one logged sample set per second before designing the pipeline.
+
+## 9. DASHBOARD REQUIREMENTS
+
+Use Streamlit.
+
+Dashboard must include:
+- CSV upload.
+- TDMS upload.
+- Live sensor readings.
+- Healthy/faulty status.
+- Anomaly alerts.
+- Vibration trend.
+- Temperature trend.
+- RPM and torque trend.
+- Operating-stage information.
+- Historical test analysis.
+- Report generation.
+
+## 10. REQUIRED DOWNLOADS
+
+Prepare:
+- All software installers.
+- Complete Python environment.
+- All package dependencies.
+- Offline environment backup.
+- VS Code offline extensions.
+- Python documentation.
+- NumPy documentation.
+- Pandas documentation.
+- SciPy documentation.
+- Scikit-learn documentation.
+- NI-DAQmx documentation.
+- LabVIEW documentation.
+- Streamlit documentation.
+- FFT and vibration-analysis reference PDFs.
+- NASA bearing/prognostics datasets for learning.
+- Synthetic healthy/faulty CSV examples.
+- Sample TDMS processing code.
+- ML training notebooks.
+- Dashboard example.
+- Offline installation guide.
+
+## 11. TOMORROW'S PREPARATION RESULTS
+
+Fill in these details before returning.
+
+Miniforge installed: [YES/NO]
+Python environment created: [YES/NO]
+All libraries installed: [YES/NO]
+Offline dependency backup created: [YES/NO]
+VS Code installed: [YES/NO]
+VS Code extensions downloaded: [YES/NO]
+JupyterLab tested: [YES/NO]
+VS Code tested: [YES/NO]
+TDMS reading tested: [YES/NO]
+CSV reading tested: [YES/NO]
+Random Forest training tested: [YES/NO]
+Model saved successfully: [YES/NO]
+Streamlit dashboard tested: [YES/NO]
+Offline test completed: [YES/NO]
+
+Missing packages/errors:
+[WRITE HERE]
+
+Downloaded files and their locations:
+[WRITE HERE]
+
+## 12. INFORMATION REQUIRED FOR NEXT DEVELOPMENT SESSION
+
+1. Actual CSV column names (non-confidential examples only).
+2. Healthy/faulty data organisation.
+3. Fault labels and fault categories.
+4. Sampling frequency.
+5. Whether data are logged once per second or contain high-frequency vibration samples.
+6. Existing LabVIEW version.
+7. NI-DAQmx availability and version.
+8. HAL-approved Python installation and communication options.
+
+## 13. NEXT DEVELOPMENT MILESTONES
+
+Milestone 1: Offline software environment.
+Milestone 2: CSV and TDMS data loading.
+Milestone 3: Data cleaning and visualisation.
+Milestone 4: Signal processing and feature extraction.
+Milestone 5: ML model training and comparison.
+Milestone 6: Accuracy and validation.
+Milestone 7: Save and deploy the trained model.
+Milestone 8: CSV upload and prediction.
+Milestone 9: LabVIEW real-time integration.
+Milestone 10: Dashboard, alerts and final testing.
+
+## 14. IMPORTANT DEVELOPMENT RULES
+
+- Keep the solution offline-compatible.
+- Do not depend on cloud AI or internet APIs.
+- Never upload confidential HAL information to public GitHub.
+- Use synthetic data for public examples.
+- Use only approved software, datasets, storage and communication methods.
+- Never invent measurements, fault labels or model accuracy.
+- Keep the first implementation simple and reliable.
+- Explain each development stage clearly.
+
